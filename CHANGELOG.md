@@ -78,6 +78,15 @@ versioning is [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
   want California held to GDPR can add `US-CA` and `us-west-1` back
   through `overrides`.
 
+### Security
+
+- Refreshed `package-lock.json` with `npm update` to clear Trivy high and
+  critical findings in transitive dependencies: axios, brace-expansion,
+  cross-spawn, fast-uri, follow-redirects, form-data, ip-address,
+  js-yaml and ws. No `package.json` ranges or overrides changed. The
+  refresh also moves Playwright to 1.66 and typescript-eslint to 8.76,
+  within their existing ranges.
+
 ### Architecture notes for downstream forks
 
 Two non-obvious Checkly v7 constraints surfaced during live testing. If
